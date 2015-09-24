@@ -1,3 +1,3 @@
 Welcome to the notebook wiki!
 
-* [IBM WebSphere MQ](IBMWebSphereMQ)
+* [IBM WebSphere MQ](IBM-WebSphere-MQ)
