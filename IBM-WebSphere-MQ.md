@@ -2,6 +2,8 @@
 http://www-01.ibm.com/support/knowledgecenter/SSFKSJ_7.5.0/com.ibm.mq.dev.doc/q022870_.htm%23q022870___Report_messages
 
 # MQMD
+    Nota: MQLONG = 4 bytes
+
     struct tagMQMD {
     MQCHAR4   StrucId;           /* Structure identifier */
     MQLONG    Version;           /* Structure version number (4 bytes) */
