@@ -1,1 +1,1 @@
-* [MQMD](MQMD)
+* [MQMD](IBM-WebSphere-MQ/MQMD)
